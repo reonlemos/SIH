@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/ui.tsx","./src/pages/applayout.tsx","./src/pages/landingpage.tsx","./src/pages/mentordashboard.tsx","./src/pages/placementdashboard.tsx","./src/pages/recruiterdashboard.tsx","./src/pages/studentdashboard.tsx"],"version":"5.9.2"}
