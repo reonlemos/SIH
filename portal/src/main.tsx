@@ -6,7 +6,6 @@ import AppLayout from './pages/AppLayout'
 import LandingPage from './pages/LandingPage'
 import StudentDashboard from './pages/StudentDashboard'
 import PlacementDashboard from './pages/PlacementDashboard'
-import MentorDashboard from './pages/MentorDashboard'
 import RecruiterDashboard from './pages/RecruiterDashboard'
 
 const router = createBrowserRouter([
@@ -17,7 +16,6 @@ const router = createBrowserRouter([
       { index: true, element: <LandingPage /> },
       { path: 'student', element: <StudentDashboard /> },
       { path: 'placement', element: <PlacementDashboard /> },
-      { path: 'mentor', element: <MentorDashboard /> },
       { path: 'recruiter', element: <RecruiterDashboard /> },
     ],
   },

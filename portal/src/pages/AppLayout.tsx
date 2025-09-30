@@ -45,7 +45,6 @@ export default function AppLayout() {
               { to: '/', label: 'Home', icon: Home },
               { to: '/student', label: 'Student' },
               { to: '/placement', label: 'Placement Cell' },
-              { to: '/mentor', label: 'Mentor' },
               { to: '/recruiter', label: 'Recruiter' },
             ].map(({ to, label, icon: Icon }) => (
               <NavLink
